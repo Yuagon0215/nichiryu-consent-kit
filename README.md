@@ -4,7 +4,7 @@
 
 A small Node.js reference for peer-support tools. Let someone use a local summary adapter with two fields and share just **one** of those fields with an eligible mentor. No chat transcripts, accounts, network calls, model credentials or runtime dependencies are required.
 
-**Local release candidate 0.1.0-rc.1.** Use synthetic data only. Licensing awaits owner approval. See [distribution status](DISTRIBUTION.md).
+**v0.1.0 · Synthetic data only.** [MIT](LICENSE) · [License scope](DISTRIBUTION.md)
 
 ## Try it
 
